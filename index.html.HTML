@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH STORE - متجر التكنولوجيا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<div>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <p>متجر تكنلوجيا , مصداقية ,توصيل سريع وامان ,اسعار تنافسية</p>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <button class="menu-btn">☰</button>
+            <div class="logo">
+                <a href="javascript:void(0)" onclick="showHome()"><img src="logo.png" alt="TECH STORE" class="logo-img" ></a>
+        
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="عن ماذا تبحث؟" data-i18n-placeholder="search-placeholder">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="header-icons">
+                <a href="#" class="icon-link" title="الموقع">📍</a>
+                <a href="javascript:void(0)" class="icon-link" onclick="toggleLanguage()" title="Language">🌐</a>
+                <a href="javascript:void(0)" class="icon-link" onclick="toggleDarkMode()" id="themeIcon" title="Theme">🌙</a>
+                <a href="#" class="icon-link" title="الحساب" onclick="showLoginPage()">👤</a>
+                <a href="#" class="icon-link" title="السلة" onclick="showCartPage()">🛒</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="#" onclick="showHome()" data-i18n="nav-home">الرئيسية</a></li>
+            <li><a href="#categories" data-i18n="nav-categories">الفئات</a></li>
+            <li><a href="#offers" data-i18n="nav-offers">العروض الخاصة</a></li>
+            <li><a href="#brands" data-i18n="nav-brands">العلامات التجارية</a></li>
+            <li><a href="#about" data-i18n="nav-about">عن المتجر</a></li>
+            <li><a href="#contact" data-i18n="nav-contact">اتصل بنا</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="mainContent">
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 data-i18n="hero-title">أحدث المنتجات التكنولوجية</h1>
+            <p data-i18n="hero-subtitle">اكتشف أفضل العروض على الحواسيب والهواتف والإكسسوارات</p>
+            <button class="shop-btn" onclick="document.getElementById('categories').scrollIntoView({behavior: 'smooth'})" data-i18n="shop-now">تسوق الآن</button>
+        </div>
+    </section>
+
+    
+
+   
+    <!-- Categories Section -->
+    <section id="categories" class="categories-section">
+        <h2 data-i18n="cat-title">تسوق حسب الفئة</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-icon">💻</div>
+                <h3 data-i18n="cat-laptops">الحواسيب المحمولة</h3>
+                <p data-i18n="cat-laptops-desc">أداء عالي وتصميم أنيق</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🖥️</div>
+                <h3 data-i18n="cat-desktops">الحواسيب المكتبية</h3>
+                <p data-i18n="cat-desktops-desc">قوة ومتانة للعمل</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">📱</div>
+                <h3 data-i18n="cat-phones">الهواتف الذكية</h3>
+                <p data-i18n="cat-phones-desc">أحدث التقنيات</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🎧</div>
+                <h3 data-i18n="cat-acc">الإكسسوارات</h3>
+                <p data-i18n="cat-acc-desc">جودة عالية وأسعار مميزة</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">⌨️</div>
+                <h3 data-i18n="cat-input">أجهزة الإدخال</h3>
+                <p data-i18n="cat-input-desc">لوحات مفاتيح وفأرات</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🖨️</div>
+                <h3 data-i18n="cat-printers">الطابعات والماسحات</h3>
+                <p data-i18n="cat-printers-desc">حلول طباعة مختلفة</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Featured Products Section -->
+<section class="featured-products">
+    <h2 data-i18n="feat-title">المنتجات المميزة</h2>
+    <div class="products-grid">
+        <div class="product-card">
+            <div class="product-image"><img src="imges/dell xps 13.jpg" alt="Dell XPS 13"></div>
+            <div class="product-info">
+                <h3>حاسوب محمول Dell XPS 13</h3>
+                <p class="specs">Intel Core i5 • 8GB RAM • 512GB SSD</p>
+                <div class="price-section">
+                    <span class="price">1,200,000 د.ع</span>
+                    <span class="discount">-20%</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/samsung s24 ultra.jpg" alt="Samsung Galaxy S24"></div>
+            <div class="product-info">
+                <h3>هاتف Samsung Galaxy S24</h3>
+                <p class="specs">6.1" AMOLED • 8GB RAM • 256GB</p>
+                <div class="price-section">
+                    <span class="price">850,000 د.ع</span>
+                    <span class="discount">-15%</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/Bose QuietComfort.jpg" alt="Bose QuietComfort"></div>
+            <div class="product-info">
+                <h3>سماعات Bose QuietComfort</h3>
+                <p class="specs">تقنية ANC • بطارية 24 ساعة</p>
+                <div class="price-section">
+                    <span class="price">450,000 د.ع</span>
+                    <span class="discount">-10%</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Laptops Category Section -->
+<section class="category-products-section">
+    <div class="category-header">
+        <h2>💻 الحواسيب المحمولة</h2>
+    </div>
+    <div class="products-grid">
+        <div class="product-card">
+            <div class="product-image"><img src="imges/ASUS VivoBook.jpg" alt="ASUS VivoBook"></div>
+            <div class="product-info">
+                <h3>حاسوب ASUS VivoBook</h3>
+                <p class="specs">Intel Core i5 • 512GB SSD</p>
+                <div class="price-section">
+                    <span class="price">880,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/HP Pavilion 15.jpg" alt="HP Pavilion"></div>
+            <div class="product-info">
+                <h3>حاسوب HP Pavilion 15</h3>
+                <p class="specs">AMD Ryzen 5 • 8GB RAM</p>
+                <div class="price-section">
+                    <span class="price">950,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/Lenovo ThinkPad.jpg" alt="Lenovo ThinkPad"></div>
+            <div class="product-info">
+                <h3>حاسوب Lenovo ThinkPad</h3>
+                <p class="specs">Intel Core i7 • 16GB RAM</p>
+                <div class="price-section">
+                    <span class="price">1,500,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Smartphones Category Section -->
+<section class="category-products-section">
+    <div class="category-header">
+        <h2>📱 الهواتف الذكية</h2>
+    </div>
+    <div class="products-grid">
+        <div class="product-card">
+            <div class="product-image"><img src="imges/iphone 14 pro.jpg" alt="iPhone 14 Pro"></div>
+            <div class="product-info">
+                <h3>هاتف iPhone 14 Pro</h3>
+                <div class="price-section">
+                    <span class="price">1,100,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/google pixel 8.jpg" alt="Google Pixel 8"></div>
+            <div class="product-info">
+                <h3>هاتف Google Pixel 8</h3>
+                <div class="price-section">
+                    <span class="price">750,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/oneplus 12.jpg" alt="OnePlus 12"></div>
+            <div class="product-info">
+                <h3>هاتف OnePlus 12</h3>
+                <div class="price-section">
+                    <span class="price">700,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Accessories Category Section -->
+<section class="category-products-section">
+    <div class="category-header">
+        <h2>🎧 الإكسسوارات</h2>
+    </div>
+    <div class="products-grid">
+        <div class="product-card">
+            <div class="product-image"><img src="imges/sony wh-1000xm5.jpg" alt="Sony WH-1000XM5"></div>
+            <div class="product-info">
+                <h3>سماعات Sony WH-1000XM5</h3>
+                <div class="price-section">
+                    <span class="price">520,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/anker 65w.jpg" alt="Anker 65w"></div>
+            <div class="product-info">
+                <h3>شاحن سريع Anker 65W</h3>
+                <div class="price-section">
+                    <span class="price">180,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/laptop bag.jpg" alt="Laptop Bag"></div>
+            <div class="product-info">
+                <h3>حقيبة لابتوب متقدمة</h3>
+                <div class="price-section">
+                    <span class="price">280,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Input Devices Category Section -->
+<section class="category-products-section">
+    <div class="category-header">
+        <h2>⌨️ أجهزة الإدخال</h2>
+    </div>
+    <div class="products-grid">
+        <div class="product-card">
+            <div class="product-image"><img src="imges/Razer DeathAdder.jpg" alt="Razer DeathAdder"></div>
+            <div class="product-info">
+                <h3>فأرة ألعاب Razer DeathAdder</h3>
+                <div class="price-section">
+                    <span class="price">350,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/Logitech MX Master.jpg" alt="Logitech MX Master"></div>
+            <div class="product-info">
+                <h3>فأرة Logitech MX Master 3S</h3>
+                <div class="price-section">
+                    <span class="price">320,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><img src="imges/Mechanical RGB.jpg" alt="Mechanical RGB"></div>
+            <div class="product-info">
+                <h3>لوحة مفاتيح Mechanical RGB</h3>
+                <div class="price-section">
+                    <span class="price">280,000 د.ع</span>
+                </div>
+                <button class="add-cart-btn">أضف للسلة</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Offers Section -->
+    <section id="offers" class="offers-section">
+        <h2>العروض الخاصة</h2>
+        <div class="offers-grid">
+            <div class="offer-card offer-card-1">
+                <h3>عرض الحواسيب</h3>
+                <p>خصم يصل إلى 30%</p>
+            </div>
+            <div class="offer-card offer-card-2">
+                <h3>عرض الهواتف</h3>
+                <p>اشتري واحد واحصل على هدية</p>
+            </div>
+            <div class="offer-card offer-card-3">
+                <h3>عرض الإكسسوارات</h3>
+                <p>شراء 3 منتجات بـ سعر 2</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section id="brands" class="brands-section">
+        <h2>العلامات التجارية الموثوقة</h2>
+        <div class="brands-grid">
+            <div class="brand-item">Dell</div>
+            <div class="brand-item">HP</div>
+            <div class="brand-item">Lenovo</div>
+            <div class="brand-item">Samsung</div>
+            <div class="brand-item">Apple</div>
+            <div class="brand-item">Sony</div>
+            <div class="brand-item">LG</div>
+            <div class="brand-item">Asus</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>عن TECH STORE</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>متجرك الموثوق للتكنولوجيا في العراق. نقدم أفضل المنتجات التكنولوجية بأسعار تنافسية وخدمة عملاء ممتازة.</p>
+                <ul class="benefits-list">
+                    <li>✓ منتجات أصلية مضمونة</li>
+                    <li>✓ ضمان شامل على جميع المنتجات</li>
+                    <li>✓ توصيل سريع إلى جميع أنحاء العراق</li>
+                    <li>✓ خدمة عملاء 24/7</li>
+                    <li>✓ سياسة استرجاع مرنة</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>اتصل بنا</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <h3>📞 الهاتف</h3>
+                <p>07882922596</p>
+            </div>
+            <div class="contact-item">
+                <h3>📧 البريد الإلكتروني</h3>
+                <p>info@techstore.iq</p>
+            </div>
+            <div class="contact-item">
+                <h3>📍 العنوان</h3>
+                <p>العراق-بغداد-شارع الصناعة</p>
+            </div>
+            <div class="contact-item">
+                <h3>⏰ ساعات العمل</h3>
+                <p>السبت - الخميس: 9:00 - 18:00</p>
+            </div>
+        </div>
+    </section>
+    </div> <!-- End mainContent -->
+
+    <!-- CART PAGE SECTION -->
+    <section id="cartPage" class="cart-page-section" style="display: none;">
+        <div class="cart-page-header">
+            <button class="back-btn" onclick="showHome()">← رجوع</button>
+            <h1>🛒 سلة التسوق</h1>
+        </div>
+        <div class="cart-page-content">
+            <div class="cart-items-container" id="cartItemsContainer">
+                <!-- سيتم ملء المحتويات من JavaScript -->
+            </div>
+            <div class="cart-summary">
+                <h3>ملخص الطلب</h3>
+                <div class="summary-row">
+                    <span>العدد الكلي:</span>
+                    <span id="totalItems">0</span>
+                </div>
+                <div class="summary-row">
+                    <span>المجموع:</span>
+                    <span id="cartTotal">0</span>
+                </div>
+                <button class="checkout-btn">متابعة الدفع</button>
+                <button class="clear-cart-btn" onclick="clearCart()">تفريغ السلة</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOGIN/ACCOUNT PAGE SECTION -->
+    <section id="loginPage" class="login-page-section" style="display: none;">
+        <div class="login-page-header">
+            <button class="back-btn" onclick="showHome()">← رجوع</button>
+            <h1>👤 حسابي</h1>
+        </div>
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-tabs">
+                    <button class="login-tab active" onclick="switchTab('login')">🔓 تسجيل دخول</button>
+                    <button class="login-tab" onclick="switchTab('signup')">✨ إنشاء حساب</button>
+                </div>
+
+                <!-- Login Form -->
+                <div id="loginTab" class="tab-content active">
+                    <h2>أهلاً وسهلاً</h2>
+                    <p class="tab-subtitle">سجل دخولك للمتابعة</p>
+                    <form class="login-form" onsubmit="handleLogin(event)">
+                        <div class="form-group">
+                            <label>البريد الإلكتروني</label>
+                            <input type="email" placeholder="example@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>كلمة المرور</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="submit-btn">دخول</button>
+                        <p class="forgot-password"><a href="#">هل نسيت كلمة المرور؟</a></p>
+                    </form>
+                </div>
+
+                <!-- Signup Form -->
+                <div id="signupTab" class="tab-content">
+                    <h2>حساب جديد</h2>
+                    <p class="tab-subtitle">انضم إلينا اليوم</p>
+                    <form class="signup-form" onsubmit="handleSignup(event)">
+                        <div class="form-group">
+                            <label>الاسم الكامل</label>
+                            <input type="text" placeholder="أحمد محمد" required>
+                        </div>
+                        <div class="form-group">
+                            <label>البريد الإلكتروني</label>
+                            <input type="email" placeholder="example@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>رقم الهاتف</label>
+                            <input type="tel" placeholder="07812345678" required>
+                        </div>
+                        <div class="form-group">
+                            <label>كلمة المرور</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <div class="form-group">
+                            <label>تأكيد كلمة المرور</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="submit-btn">إنشاء الحساب</button>
+                        <p class="terms"><input type="checkbox" required> <span>أوافق على <a href="#">شروط الاستخدام</a> و <a href="#">سياسة الخصوصية</a></span></p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Benefits Section -->
+            <div class="login-benefits">
+                <h3>مميزات حسابك ويانا</h3>
+                <div class="benefits">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🎁</span>
+                        <span>عروض حصرية</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">📦</span>
+                        <span>تتبع الطلبات</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">⭐</span>
+                        <span>نقاط مكافآت</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">💳</span>
+                        <span>دفع آمن</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TERMS AND CONDITIONS SECTION -->
+    <section id="termsPage" class="info-page-section" style="display: none;">
+        <div class="info-page-header">
+            <button class="back-btn" onclick="showHome()">← رجوع</button>
+            <h1>⚖️ الشروط والأحكام</h1>
+        </div>
+        <div class="info-page-content">
+            <div class="info-card">
+                <h3>1. مقدمة</h3>
+                <p>باستخدامك لموقع TECH STORE، فإنك توافق على الالتزام بالشروط والأحكام المنصوص عليها هنا.</p>
+                <h3>2. سياسة الشراء</h3>
+                <p>تخضع جميع الطلبات لتوفر المنتج في المخزن. نحن نحتفظ بالحق في إلغاء أي طلب في حال وجود خطأ في السعر أو المواصفات.</p>
+                <h3>3. الضمان</h3>
+                <p>تأتي معظم أجهزتنا بضمان لمدة سنة واحدة ضد العيوب المصنعية، ولا يشمل سوء الاستخدام.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRIVACY POLICY SECTION -->
+    <section id="privacyPage" class="info-page-section" style="display: none;">
+        <div class="info-page-header">
+            <button class="back-btn" onclick="showHome()">← رجوع</button>
+            <h1>🔒 سياسة الخصوصية</h1>
+        </div>
+        <div class="info-page-content">
+            <div class="info-card">
+                <h3>حماية بياناتك</h3>
+                <p>نحن في TECH STORE نلتزم بحماية خصوصيتك. لا نقوم بمشاركة بياناتك الشخصية (الاسم، العنوان، الهاتف) مع أي طرف ثالث خارج عملية التوصيل.</p>
+                <h3>كيف نستخدم معلوماتك؟</h3>
+                <p>نستخدم معلوماتك فقط لتحسين تجربة التسوق الخاصة بك، وتوصيل الطلبات، وإرسال العروض الحصرية لك.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ PAGE SECTION -->
+    <section id="faqPage" class="info-page-section" style="display: none;">
+        <div class="info-page-header">
+            <button class="back-btn" onclick="showHome()">← رجوع</button>
+            <h1>❓ الأسئلة الشائعة</h1>
+        </div>
+        <div class="info-page-content">
+            <div class="info-card">
+                <h3>• ما هي طرق الدفع المتوفرة؟</h3>
+                <p>نوفر خدمة الدفع عند الاستلام في جميع محافظات العراق، بالإضافة إلى الدفع عبر زين كاش.</p>
+                <h3>• كم يستغرق التوصيل؟</h3>
+                <p>داخل بغداد: 24-48 ساعة. باقي المحافظات: 3-5 أيام عمل.</p>
+                <h3>• هل المنتجات أصلية؟</h3>
+                <p>نعم، جميع منتجاتنا أصلية 100% وتأتي مع ضمان حقيقي من TECH STORE.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRACK ORDER PAGE SECTION -->
+    <section id="trackOrderPage" class="info-page-section" style="display: none;">
+        <div class="info-page-header">
+            <button class="back-btn" onclick="showHome()">← رجوع</button>
+            <h1>📦 تتبع طلبك</h1>
+        </div>
+        <div class="info-page-content">
+            <div class="info-card" style="text-align: center;">
+                <h3>أدخل رقم الطلب الخاص بك</h3>
+                <p>ستجده في الرسالة التي وصلتك عند إتمام الشراء</p>
+                <div style="margin: 20px 0;">
+                    <input type="text" placeholder="مثلاً: #TS-12345" style="padding: 12px; width: 250px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                <button class="submit-btn" style="width: auto; padding: 10px 40px;" onclick="showNotification('🔍 جاري البحث عن طلبك...')">تتبع الآن</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 data-i18n="footer-about">عن المتجر</h4>
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="showAboutPage()" data-i18n="about-us">من نحن</a></li>
+                    <li><a href="javascript:void(0)" onclick="showTermsPage()" data-i18n="terms">الشروط والأحكام</a></li>
+                    <li><a href="javascript:void(0)" onclick="showPrivacyPage()" data-i18n="privacy">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 data-i18n="footer-shop">التسوق</h4>
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="document.getElementById('categories').scrollIntoView({behavior: 'smooth'})">الفئات</a></li>
+                    <li><a href="javascript:void(0)" onclick="document.getElementById('offers').scrollIntoView({behavior: 'smooth'})">العروض الخاصة</a></li>
+                    <li><a href="javascript:void(0)" onclick="showHome()">المنتجات الجديدة</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 data-i18n="footer-support">الدعم</h4>
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">اتصل بنا</a></li>
+                    <li><a href="javascript:void(0)" onclick="showFAQPage()">الأسئلة الشائعة</a></li>
+                    <li><a href="javascript:void(0)" onclick="showTrackOrderPage()">تتبع الطلب</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 data-i18n="footer-follow">تابعنا</h4>
+                <div class="social-links">
+                    <a href="https://web.facebook.com/profile.php?id=61577346781546">Facebook</a>
+                    <a href="https://www.instagram.com/tech.stores1/">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TECH STORE. جميع الحقوق محفوظة. | العراق 🇮🇶</p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/9647882922596" class="float-btn whatsapp-float" target="_blank" title="تواصل معنا">💬</a>
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" id="backToTop" class="float-btn back-to-top" title="للأعلى">↑</button>
+    </div>
+
+    </div> <!-- End of main container -->
+    
+    <!-- JavaScript -->
+    <script src="scriptfile.js"></script>
+</body>
+</html>
